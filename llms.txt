@@ -1,0 +1,8 @@
+# gtjevptje.github.io
+
+> The GitHub Pages root of gtjevptje. Its main project is Macronaut, a free, open-source (GPL-3.0-or-later) auto clicker and visual macro recorder for Windows 10 and 11 that reacts to the screen.
+
+- [Macronaut](https://gtjevptje.github.io/Macronaut/): the app, its features and the FAQ
+- [Macronaut llms.txt](https://gtjevptje.github.io/Macronaut/llms.txt): every Macronaut page in one list, with what each answers
+- [Download](https://gtjevptje.github.io/Macronaut/download.html): the current version, the .exe, installer, Microsoft Store and winget
+- [Source and releases](https://github.com/gtjevptje/Macronaut): the code and the release notes
